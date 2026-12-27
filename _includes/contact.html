@@ -1,7 +1,6 @@
 <section class="contact" id="contact">
   <h2>Contact me</h2>
   <p>Tell me what you're looking for, and I'll let you know what's ready and how to get it to you.</p>
-  <p class="who">Timothy White, {{ site.title }}</p>
-  <p><a class="mail" href="mailto:{{ site.business.email }}">{{ site.business.email }}</a></p>
+  <p style="max-width: none"><a class="mail" href="mailto:{{ site.business.email }}">{{ site.business.email }}</a></p>
   {% if site.business.phone != "" %}<p>Feel free to call or text: <a class="tel" href="tel:+1{{ site.business.phone | remove: "-" }}">{{ site.business.phone }}</a></p>{% endif %}
 </section>
