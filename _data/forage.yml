@@ -15,7 +15,7 @@ spring:
 later:
   - season: Summer dearth
     image: 3-summer-forage-labeled.jpg
-    text: Native perennials that sustain our colonies between the spring tree flow and the fall bloom.
+    text: Native perennials that help sustain our colonies between the spring tree flow and the fall bloom.
     alt: Watercolor study of spotted beebalm, narrowleaf mountainmint and common milkweed with a honey bee
     plants:
       - { name: Spotted Beebalm, latin: Monarda punctata }
