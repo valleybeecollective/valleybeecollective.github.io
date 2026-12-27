@@ -1,5 +1,4 @@
 # Top menu
-- { label: Honey,      url: "#honey" }
-- { label: Forage,     url: "#forage" }
-- { label: Beekeepers, url: "#beekeepers" }
-- { label: Contact,    url: "#contact" }
+- { label: Buy honey,      url: "#sizes" }
+- { label: For beekeepers, url: "#beekeepers" }
+- { label: Contact,        url: "#contact" }

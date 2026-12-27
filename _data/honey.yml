@@ -5,6 +5,7 @@ jars:
   - { size: Glass honey bear, weight: 12 oz }
   - { size: 1 lb jar }
   - { size: 2 lb jar }
+  - { size: 4 lb jar }
 bulk:
   - { size: Half gallon,   weight: 6 lb }
   - { size: Gallon,        weight: 12 lb }

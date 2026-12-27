@@ -2,12 +2,16 @@
 spring:
   - name: Black Locust
     latin: Robinia pseudoacacia
-    text: An intense flow with a short window. The honey is light and mild.
+    text: An intense flow with a short window. The honey is pale gold, light and mild.
     alt: Watercolor of a black locust branch with hanging white blossoms and two honey bees
+    jar: 8-honey-jar-black-locust.jpg
+    jar_alt: Watercolor of a jar of pale gold black locust honey beside a sprig of white blossom
   - name: Tulip Poplar
     latin: Liriodendron tulipifera
-    text: Maryland's main spring flow. The honey is dark amber.
+    text: Maryland's main spring flow. The honey is dark amber with a deep reddish-brown color and a bolder flavor.
     alt: Watercolor of a tulip poplar flower and leaves with a honey bee inside the blossom
+    jar: 8-honey-jar-tulip-poplar.jpg
+    jar_alt: Watercolor of a jar of deep reddish-brown tulip poplar honey beside a tulip poplar flower
 later:
   - season: Summer dearth
     image: 3-summer-forage-labeled.jpg
