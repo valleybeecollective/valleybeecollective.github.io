@@ -1,0 +1,9 @@
+<section class="keep" id="beekeepers">
+  <img src="{{ '/assets/img/5-hives-forage.jpg' | relative_url }}" alt="Watercolor of two weathered white Langstroth hives on a wooden stand in Pleasant Valley with honey bees at the entrances, wildflowers, a split-rail fence and blue hills" width="1152" height="864" loading="lazy">
+  <div>
+    <h2>For beekeepers</h2>
+    {% for i in site.data.bees %}<h3>{{ i.name }}</h3><p>{{ i.text }}</p>
+    {% endfor %}
+    {% include mail.html subject="Queens and nucs" label="Contact me about bees" %}
+  </div>
+</section>

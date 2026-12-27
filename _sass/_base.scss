@@ -1,0 +1,18 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); overflow-x: hidden; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 500; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(38px, 4.4vw, 56px); }
+h3 { font-size: 27px; }
+p { margin: 0; max-width: 46ch; text-wrap: pretty; }
+ul { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--leaf); outline-offset: 4px; }
+.btn { display: inline-block; min-height: 50px; padding: 12px 24px; border-radius: 3px; background: var(--leaf); color: #fff; font-weight: 600; text-decoration: none; }
+.btn:hover { background: #374d2d; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; z-index: 9; background: #fff; padding: 10px; }
+.prose { max-width: 1160px; margin: 0 auto; padding: 72px 28px 110px; }
+.prose h1 { font-size: 48px; margin-bottom: 18px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

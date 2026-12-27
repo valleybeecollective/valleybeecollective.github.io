@@ -1,0 +1,11 @@
+# What we sell. One line each: a size, and a weight if it helps.
+jars:
+  - { size: 8 oz jar }
+  - { size: 11 oz jar }
+  - { size: Glass honey bear, weight: 12 oz }
+  - { size: 1 lb jar }
+  - { size: 2 lb jar }
+bulk:
+  - { size: Half gallon,   weight: 6 lb }
+  - { size: Gallon,        weight: 12 lb }
+  - { size: 5-gallon pail, weight: 60 lb }

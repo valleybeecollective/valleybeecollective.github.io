@@ -1,0 +1,7 @@
+<header class="top">
+  <a class="brand" href="#main"><img src="{{ '/assets/img/bee.webp' | relative_url }}" alt="" width="521" height="405">{{ site.title }}</a>
+  <nav aria-label="Main">
+    {% for i in site.data.nav %}<a href="{{ '/' | relative_url }}{{ i.url }}">{{ i.label }}</a>
+    {% endfor %}
+  </nav>
+</header>

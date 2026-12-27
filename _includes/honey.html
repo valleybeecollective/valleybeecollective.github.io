@@ -1,0 +1,23 @@
+<section class="part" id="honey">
+  <h2>Honey</h2>
+  <p class="line">What fills the supers</p>
+  <p>Two spring trees give us most of the honey we harvest in Pleasant Valley.</p>
+  <div class="trees">
+    {% for t in site.data.forage.spring %}<div>
+      <img src="{{ '/assets/img/honey-page-spring-flow.jpg' | relative_url }}" alt="{{ t.alt }}" width="1344" height="756" loading="lazy">
+      <h3>{{ t.name }}</h3>
+      <p class="latin">{{ t.latin }}</p>
+      <p>{{ t.text }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="sizes">
+    <div><h3>Jars</h3><ul>{% for i in site.data.honey.jars %}<li>{{ i.size }}{% if i.weight %} <span>{{ i.weight }}</span>{% endif %}</li>{% endfor %}</ul></div>
+    <div><h3>Bulk</h3><ul>{% for i in site.data.honey.bulk %}<li>{{ i.size }}{% if i.weight %} <span>{{ i.weight }}</span>{% endif %}</li>{% endfor %}</ul></div>
+    <div>
+      <p>Single-source raw honey from Pleasant Valley and nearby Frederick County.</p>
+      {% include mail.html subject="Honey" label="Contact me about honey" %}
+      <p class="small">Do not feed honey to infants under one year old.</p>
+    </div>
+  </div>
+</section>

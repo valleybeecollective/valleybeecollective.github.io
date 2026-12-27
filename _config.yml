@@ -1,0 +1,30 @@
+# Site-wide settings
+title: Valley Bee Collective
+tagline: Pure, Local Raw Maryland Honey
+description: >-
+  Pure, Local Raw Maryland Honey from Pleasant Valley, near Knoxville.
+  Jars, bulk honey, queens and nucs.
+url: "https://www.valleybeecollective.com"
+baseurl: ""    # only if the repository is NOT named <account>.github.io, e.g. /valley-bee
+lang: en
+
+# Business details, used across the site
+business:
+  email: valleybeecollective@gmail.com
+  phone: "301-960-8374"    # leave blank to keep the phone number off the site
+  place: "Pleasant Valley, Maryland"
+  headline: "Pure, Local Raw Maryland Honey"
+  subhead: "Raw, unfiltered, and never blended — from Pleasant Valley and the working farms and woodlots around us."
+
+# Build settings
+markdown: kramdown
+permalink: /:basename/
+sass:
+  style: compressed
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }

@@ -1,0 +1,26 @@
+# The three-season story. Spring fills the supers; summer and fall sustain the colonies.
+spring:
+  - name: Black Locust
+    latin: Robinia pseudoacacia
+    text: An intense flow with a short window. The honey is light and mild.
+    alt: Watercolor of a black locust branch with hanging white blossoms and two honey bees
+  - name: Tulip Poplar
+    latin: Liriodendron tulipifera
+    text: Maryland's main spring flow. The honey is dark amber.
+    alt: Watercolor of a tulip poplar flower and leaves with a honey bee inside the blossom
+later:
+  - season: Summer dearth
+    image: 3-summer-forage-labeled.jpg
+    text: Native perennials that sustain our colonies between the spring tree flow and the fall bloom.
+    alt: Watercolor study of spotted beebalm, narrowleaf mountainmint and common milkweed with a honey bee
+    plants:
+      - { name: Spotted Beebalm, latin: Monarda punctata }
+      - { name: Narrowleaf Mountainmint, latin: Pycnanthemum tenuifolium }
+      - { name: Common Milkweed, latin: Asclepias syriaca }
+  - season: Fall build-up
+    image: 4-fall-forage-labeled.jpg
+    text: Late-season builders. This essential fall forage helps our colonies prepare for winter.
+    alt: Watercolor study of showy goldenrod and aromatic aster with two honey bees carrying golden pollen
+    plants:
+      - { name: Showy Goldenrod, latin: Solidago speciosa }
+      - { name: Aromatic Aster, latin: Symphyotrichum oblongifolium }
