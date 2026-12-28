@@ -1,10 +1,11 @@
 # Site-wide settings
+# Site-wide settings
 title: Valley Bee Collective
 tagline: Pure, Local Raw Maryland Honey
 description: >-
   Pure, Local Raw Maryland Honey for sale from a collective of local
   beekeepers in Pleasant Valley, Knoxville. Ask about queens and nucs.
-url: "https://www.valleybeecollective.com"
+url: "https://valleybeecollective.com"
 baseurl: ""    # only if the repository is NOT named <account>.github.io, e.g. /valley-bee
 lang: en
 
@@ -22,9 +23,9 @@ permalink: /:basename/
 sass:
   style: compressed
 plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
+- jekyll-seo-tag
+- jekyll-sitemap
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]
 defaults:
-  - scope: { path: "" }
-    values: { layout: page }
+- scope: { path: "" }
+  values: { layout: page }
