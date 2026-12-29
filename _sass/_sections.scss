@@ -18,7 +18,7 @@
   .small { margin-top: 18px; font-size: 16px; }
 }
 .line { font: 500 27px/1.2 var(--display); color: var(--leaf); }
-.note { margin-top: 56px; }
+.note { margin-top: 56px; .text { margin-top: 1em; } }
 // Links that jump to another part of the page
 .jump { margin-top: 26px;
   a { display: inline-block; padding: 8px 0; margin-right: 28px; color: var(--leaf); font-weight: 600; }
@@ -49,6 +49,7 @@
 .keeper { padding-top: 40px;
   p { margin-top: 18px; max-width: 60ch; font-size: 20px; }
 }
+.photo { width: 100%; max-width: 560px; margin-top: 28px; border-radius: 3px; }
 .wax { padding-top: 56px; padding-bottom: 72px; }
 .keep { display: grid; grid-template-columns: 5fr 2fr; align-items: center; gap: 40px 56px; max-width: 1440px; margin: 0 auto; padding: 32px 56px 32px 24px;
   img { width: 100%; mix-blend-mode: multiply; }
@@ -109,4 +110,43 @@
 
 @media (max-width: 1100px) {
   .studies li { flex-direction: column; }
+}
+
+// Computers: every section shares one centered column with two halves,
+// so all headings, words and paintings line up on the same two edges.
+@media (min-width: 961px) {
+  :root { --col: 1120px; --gap: 80px; --side: max(40px, calc((100% - var(--col)) / 2)); }
+  .top { padding: 16px var(--side); }
+  .hero .words { top: 9%; left: 43.4%; width: 26%; }
+  .hero h1 { font-size: 3.7vw; }
+
+  .part, .keep, .contact { max-width: none; padding: 104px var(--side); }
+  .valley { padding-top: 104px; }
+  .valley > div { max-width: none; padding: 0 var(--side) 72px; }
+  .split, .valley > .split { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--gap); align-items: start; }
+  .split p, .valley p, .keeper p { max-width: none; font-size: 19px; }
+  .split .line { font-size: 27px; margin-bottom: 0; }
+  .split .text > p:first-child, .split > p { margin-top: 10px; }
+
+  .trees { gap: 0 var(--gap); margin-top: 48px; }
+  .trees > div > img:first-child { width: 116%; max-width: none; margin-left: -8%; }
+  .trees h3, .trees p { padding: 0; }
+  .trees p { max-width: none; }
+  .trees img.jar { width: 72%; max-width: 380px; margin: auto auto 0; }
+  .note { margin-top: 64px; .text { margin-top: 0; } }
+
+  .studies, .sizes { gap: 0 var(--gap); margin-top: 48px; }
+  .sizes li { display: flex; justify-content: space-between; }
+
+  // Slightly enlarged so the painted edge, not its white margin, meets the column.
+  .keep { grid-template-columns: 1fr 1fr; gap: 0 var(--gap); padding-top: 24px; padding-bottom: 24px; }
+  .keep img { width: 108%; max-width: none; margin-left: -4%; }
+  .keep p { max-width: none; }
+  .wax { padding-bottom: 0; }
+  .keeper { padding-top: 24px; }
+
+  .contact { text-align: left; }
+  .contact p { margin: 16px 0 0; }
+  .contact .mail { font-size: 36px; }
+  .foot { padding: 24px var(--side) 40px; text-align: left; }
 }

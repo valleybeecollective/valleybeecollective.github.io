@@ -1,8 +1,12 @@
 <section class="part" id="honey">
-  <h2>Honey</h2>
-  <p class="line">What fills the supers</p>
+  <div class="split">
+  <div><h2>Honey</h2>
+  <p class="line">What fills the supers</p></div>
+  <div class="text">
   <p>In spring, two native trees give us most of what we harvest in Pleasant Valley. Black locust blooms first, in May, and tulip poplar follows before the locust fades.</p>
   <p style="margin-top: 1em">We never blend our honey, but the bees do. They mix nectar from whatever is in bloom, so a jar rarely comes from just one kind of flower. Most springs, black locust dominates the early crop. We add and pull the honey supers around each bloom to keep the two as separate as we can.</p>
+  </div>
+  </div>
   <div class="trees">
     {% for t in site.data.forage.spring %}<div>
       <img src="{{ '/assets/img/honey-page-spring-flow.jpg' | relative_url }}" alt="{{ t.alt }}" width="1344" height="756" loading="lazy">
@@ -13,7 +17,11 @@
     </div>
     {% endfor %}
   </div>
-  <p class="note">Later in the season, our bees forage on a wide range of flowers. When that honey comes in darker amber, we often call it wildflower, because no single bloom defines it.</p>
-  <p style="margin-top: 1em">Stir our lighter honey into tea or drizzle it over yogurt. Save the darker honey for warm biscuits, baking and sharp cheese.</p>
+  <div class="split note">
+  <p>Later in the season, our bees forage on a wide range of flowers. When that honey comes in darker amber, we often call it wildflower, because no single bloom defines it.</p>
+  <div class="text">
+  <p>Stir our lighter honey into tea or drizzle it over yogurt. Save the darker honey for warm biscuits, baking and sharp cheese.</p>
   <p class="jump"><a href="#sizes">Buy honey</a></p>
+  </div>
+  </div>
 </section>
