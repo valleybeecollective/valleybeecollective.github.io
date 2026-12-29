@@ -1,12 +1,15 @@
 <section class="part" id="sizes">
   <div class="split">
   <div><h2>Buy honey</h2>
-  <p class="line">Jars and bulk</p></div>
+  <p class="line">Jars and bulk</p>
+    <img class="photo" src="{{ '/assets/img/9-honey-jars-photo.jpg' | relative_url }}" alt="Two labeled jars of amber Valley Bee Collective honey, 1 lb and 11 oz, in front of a white picket fence and pink cosmos" width="1200" height="1200" loading="lazy">
+  </div>
   <p>Single-source raw honey, which means each jar comes from a single bee yard in Pleasant Valley or nearby in Frederick or Washington County. To order, <a href="#contact">email, call or text me</a>. We supply shops in Maryland and Virginia too.</p>
   </div>
   <div class="sizes">
     <div><h3>Jars</h3><ul>{% for i in site.data.honey.jars %}<li>{{ i.size }}{% if i.weight %} <span>{{ i.weight }}</span>{% endif %}</li>{% endfor %}</ul></div>
     <div><h3>Bulk</h3><ul>{% for i in site.data.honey.bulk %}<li>{{ i.size }}{% if i.weight %} <span>{{ i.weight }}</span>{% endif %}</li>{% endfor %}</ul></div>
   </div>
+  <p class="soon">Beeswax is coming soon.</p>
   <p class="small">Do not feed honey to infants under one year old.</p>
 </section>
