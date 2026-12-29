@@ -28,4 +28,11 @@ plugins:
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]
 defaults:
 - scope: { path: "" }
-  values: { layout: page }
+  values:
+    layout: page
+    # Picture shown when someone shares a link to the site
+    image:
+      path: /assets/img/10-share-link.jpg
+      width: 1200
+      height: 630
+      alt: Watercolor of Pleasant Valley with black locust and tulip poplar blossom and honey bees
