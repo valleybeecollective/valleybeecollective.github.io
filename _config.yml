@@ -14,6 +14,8 @@ business:
   email: valleybeecollective@gmail.com
   phone: "301-960-8374"    # leave blank to keep the phone number off the site
   place: "Pleasant Valley, Maryland"
+  opens: "08:00"     # every day, same as the Google listing
+  closes: "20:00"
   headline: "Pure, Local Raw Maryland Honey"
   subhead: "Raw, unfiltered, and never blended — from Pleasant Valley and the working farms and woodlots around us."
 

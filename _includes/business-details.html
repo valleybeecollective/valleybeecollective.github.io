@@ -1,0 +1,36 @@
+{%- comment -%} Business details for search engines and AI tools. Visitors don't see this. No street address, on purpose. {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "{{ site.url }}/#business",
+  "name": {{ site.title | jsonify }},
+  "description": {{ site.description | strip | jsonify }},
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}/assets/img/10-share-link.jpg",
+  "email": {{ site.business.email | jsonify }},
+  {% if site.business.phone != "" %}"telephone": "+1-{{ site.business.phone }}",{% endif %}
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Knoxville",
+    "addressRegion": "MD",
+    "postalCode": "21758",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "State", "name": "Maryland" },
+    { "@type": "State", "name": "Virginia" },
+    { "@type": "State", "name": "West Virginia" }
+  ],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": {{ site.business.opens | jsonify }},
+    "closes": {{ site.business.closes | jsonify }}
+  },
+  "makesOffer": [
+    { "@type": "Offer", "name": "Raw local Maryland honey", "description": "Raw, unfiltered, single-source honey in jars and in bulk." }{% for b in site.data.bees %},
+    { "@type": "Offer", "name": {{ b.name | jsonify }}, "description": {{ b.text | jsonify }} }{% endfor %}
+  ]
+}
+</script>
